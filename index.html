@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Mic Podcast — conversations, ideas and stories that inspire.">
+    <title>The Mic Podcast | Real Talk, Real Stories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">THE<span>MIC.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#hosts">Hosts</a></li>
+                <li><a href="#episodes">Episodes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#subscribe" class="nav-button">Subscribe</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO THE MIC PODCAST</p>
+                    <h1>Real Talk.<br><span>Real Stories.</span><br>Real Impact.</h1>
+                    <p>
+                        Conversations that inspire, educate and challenge
+                        the way you see the world. Tune in and be part of
+                        the conversation.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#episodes" class="btn btn-primary">Explore Episodes</a>
+                        <a href="#about" class="btn btn-outline">Discover Our Story</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=85"
+                        alt="Podcast microphone in a recording studio">
+                    <div class="image-label">
+                        <span class="live-dot"></span>
+                        NEW EPISODES EVERY WEEK
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">OUR STORY</p>
+                    <h2>More Than Just <span>A Podcast</span></h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        The Mic Podcast is a platform for meaningful conversations.
+                        We bring together interesting people, fresh ideas and
+                        powerful stories to explore topics that matter.
+                    </p>
+                    <p>
+                        From personal growth and business to technology,
+                        entertainment and everyday life, every episode gives
+                        you something new to think about.
+                    </p>
+                    <a href="#episodes" class="text-link">Discover our episodes →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hosts Section -->
+        <section class="hosts section-padding" id="hosts">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MEET THE PEOPLE BEHIND THE MIC</p>
+                    <h2>Meet Our <span>Hosts</span></h2>
+                    <p>The voices bringing every conversation to life.</p>
+                </div>
+
+                <div class="host-grid">
+                    <article class="host-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=85"
+                            alt="Portrait of host James Carter">
+                        <div class="host-info">
+                            <h3>James Carter</h3>
+                            <p class="host-role">Lead Host</p>
+                            <p>Passionate about business, personal growth and inspiring conversations.</p>
+                        </div>
+                    </article>
+
+                    <article class="host-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=85"
+                            alt="Portrait of host Sarah Williams">
+                        <div class="host-info">
+                            <h3>Sarah Williams</h3>
+                            <p class="host-role">Co-Host</p>
+                            <p>Bringing fresh perspectives on culture, lifestyle and modern living.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Episodes Section -->
+        <section class="episodes section-padding" id="episodes">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LISTEN AND LEARN</p>
+                    <h2>Latest <span>Episodes</span></h2>
+                    <p>Find a conversation that speaks to you.</p>
+                </div>
+
+                <div class="search-area">
+                    <input
+                        type="search"
+                        id="episodeSearch"
+                        placeholder="Search episodes by title or topic..."
+                        aria-label="Search podcast episodes">
+                    <button type="button" id="clearSearch" class="clear-search">Clear</button>
+                </div>
+
+                <p class="results-count" id="resultsCount" aria-live="polite"></p>
+
+                <div class="episode-grid" id="episodeGrid">
+
+                    <article class="episode-card" data-title="Building a Successful Business" data-topic="business entrepreneurship success">
+                        <img
+                            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=85"
+                            alt="Business discussion">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 01 · 35 MIN</span>
+                            <h3>Building a Successful Business</h3>
+                            <p>Discover the mindset, discipline and strategies behind building a business from the ground up.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                    <article class="episode-card" data-title="The Power of Personal Growth" data-topic="personal development motivation mindset">
+                        <img
+                            src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=85"
+                            alt="Person enjoying a peaceful moment">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 02 · 42 MIN</span>
+                            <h3>The Power of Personal Growth</h3>
+                            <p>Learn how small daily habits can help you become more confident, focused and productive.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                    <article class="episode-card" data-title="Technology and the Future" data-topic="technology innovation artificial intelligence">
+                        <img
+                            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85"
+                            alt="Technology and digital devices">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 03 · 38 MIN</span>
+                            <h3>Technology and the Future</h3>
+                            <p>Explore how technology and innovation are changing our work, businesses and everyday lives.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                    <article class="episode-card" data-title="Money Habits That Matter" data-topic="money finance savings wealth">
+                        <img
+                            src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=85"
+                            alt="Financial planning">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 04 · 31 MIN</span>
+                            <h3>Money Habits That Matter</h3>
+                            <p>Understand budgeting, saving and the habits that can improve your financial decisions.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                    <article class="episode-card" data-title="Finding Your Purpose" data-topic="purpose life inspiration goals">
+                        <img
+                            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=85"
+                            alt="Sunrise over a landscape">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 05 · 40 MIN</span>
+                            <h3>Finding Your Purpose</h3>
+                            <p>A thoughtful conversation about discovering your direction and making meaningful choices.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                    <article class="episode-card" data-title="The Art of Communication" data-topic="communication relationships confidence">
+                        <img
+                            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85"
+                            alt="People having a conversation">
+                        <div class="episode-info">
+                            <span class="episode-number">EPISODE 06 · 36 MIN</span>
+                            <h3>The Art of Communication</h3>
+                            <p>Learn why listening, clarity and empathy are essential in everyday communication.</p>
+                            <a href="#subscribe" class="episode-link">Listen to episode →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="no-results" id="noResults" hidden>
+                    <h3>No episodes found</h3>
+                    <p>Try another title or topic.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscribe Section -->
+        <section class="subscribe section-padding" id="subscribe">
+            <div class="container subscribe-content">
+                <p class="eyebrow">NEVER MISS AN EPISODE</p>
+                <h2>Stay Connected.<br><span>Keep Listening.</span></h2>
+                <p>Follow The Mic Podcast and discover new conversations every week.</p>
+
+                <div class="subscribe-links">
+                    <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">Spotify</a>
+                    <a href="https://podcasts.apple.com/" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+                </div>
+                <p class="subscribe-note">These links currently lead to the platforms' homepages. Replace them with your podcast's actual show links when available.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">GET IN TOUCH</p>
+                    <h2>Let's Start <span>A Conversation</span></h2>
+                    <p>Have a question, suggestion or want to be a guest on the show? We'd love to hear from you.</p>
+                </div>
+
+                <div class="contact-details">
+                    <p><strong>Email:</strong> hello@them podcast.com</p>
+                    <p><strong>Phone:</strong> +234 800 000 0000</p>
+                    <p><strong>Location:</strong> Port Harcourt, Nigeria</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">THE<span>MIC.</span></a>
+            <p>Real Talk. Real Stories. Real Impact.</p>
+            <p>© <span id="currentYear"></span> The Mic Podcast. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
